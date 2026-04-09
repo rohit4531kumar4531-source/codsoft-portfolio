@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Rohit Kumar</h1>
+    <p>Web Developer | CSE Student</p>
+</header>
+
+<section id="about">
+    <img src="profile.jpeg" alt="My Photo">
+</section>
+
+<section id="about1">
+    <h2>
+        I am a B.Tech CSE student learning web development and programming.
+    </h2>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>C Programming</li>
+        <li>JavaScript (Beginner)</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>Designed my personal portfolio using HTML & CSS.</p>
+    </div>
+
+    <div class="project">
+        <h3>Calculator App</h3>
+        <p>Created a simple calculator using JavaScript.</p>
+    </div>
+</section>
+
+<section id="resume">
+    <h2>Resume</h2>
+    <p><a href="resume.pdf" download>Download Resume</a></p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: rohit@gmail.com</p>
+    <p>Phone: 9876567894</p>
+</section>
+
+<footer>
+    <p>© 2026 Rohit Kumar</p>
+</footer>
+
+
+<script>
+    // Smooth scroll effect
+    document.querySelectorAll("a").forEach(anchor => {
+        anchor.addEventListener("click", function(e) {
+            e.preventDefault();
+        });
+    });
+
+    // Simple animation on load
+    window.onload = () => {
+        document.body.style.opacity = "1";
+    };
+</script>
+
+</body>
+</html>
